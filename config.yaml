@@ -1,0 +1,48 @@
+pet:
+  name: "小星"
+  model_path: "assets/models/default.glb"
+  position:
+    x: 100
+    y: 800
+
+llm:
+  provider: "openai_compatible"
+  api_base: "https://api.deepseek.com/v1"
+  api_key: ""
+  model: "deepseek-chat"
+  max_tokens: 2048
+  temperature: 0.8
+
+voice:
+  stt_model: "base"
+  tts_voice: "zh-CN-XiaoxiaoNeural"
+  tts_rate: "+0%"
+  vad_sensitivity: 0.5
+  always_listen: false
+  hotkey: "caps_lock"
+
+heartbeat:
+  enabled: true
+  interval_minutes: 30
+  proactive_greeting: true
+  idle_threshold_minutes: 120
+
+automation:
+  enabled: true
+  require_confirmation: true
+  screen_understanding: false
+
+soul:
+  personality_file: "assets/personalities/default.yaml"
+  mood_auto_decay: true
+
+skills:
+  music:
+    enabled: true
+    provider: "netease"
+  weather:
+    enabled: true
+    api_key: ""
+    location: "auto"
+  reminder:
+    enabled: true
